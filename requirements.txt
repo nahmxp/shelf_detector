@@ -1,0 +1,15 @@
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+streamlit
+opencv-python
+Pillow
+faiss-gpu-cu12
+transformers==4.48.0
+supervision
+groundingdino-py
+easyocr
+requests
+numpy
+tqdm
+ollama

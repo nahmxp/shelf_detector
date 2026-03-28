@@ -1,0 +1,12 @@
+{
+  "products": [
+    {"id": 1, "name": "Himalaya Purifying Neem Face Wash", "brand": "Himalaya", "tags": ["neem", "purifying", "face wash", "green"]},
+    {"id": 2, "name": "Himalaya Brightening Vitamin C Face Wash", "brand": "Himalaya", "tags": ["vitamin c", "brightening", "face wash", "orange"]},
+    {"id": 3, "name": "Himalaya Natural Glow Face Wash", "brand": "Himalaya", "tags": ["natural glow", "face wash", "pink"]},
+    {"id": 4, "name": "Simple Refreshing Gel Wash", "brand": "Simple", "tags": ["refreshing", "gel wash", "simple", "blue"]},
+    {"id": 5, "name": "Simple Purifying Gel Wash", "brand": "Simple", "tags": ["purifying", "gel wash", "simple"]},
+    {"id": 6, "name": "Ponds Bright Miracle Face Wash", "brand": "Ponds", "tags": ["bright", "miracle", "face wash", "ponds"]},
+    {"id": 7, "name": "Lily Face Wash Neem Variant", "brand": "Lily", "tags": ["neem", "face wash", "lily", "green"]},
+    {"id": 8, "name": "Lily Face Wash Lemon Variant", "brand": "Lily", "tags": ["lemon", "face wash", "lily", "yellow"]}
+  ]
+}
